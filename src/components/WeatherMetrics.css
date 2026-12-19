@@ -1,0 +1,115 @@
+/* ==============================
+   WEATHER METRICS
+============================== */
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metric-card {
+  min-width: 0;
+  min-height: 108px;
+  padding: 16px;
+
+  transition: 0.25s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-4px);
+  border-color: #6488ed;
+  background: rgba(24, 35, 83, 0.8);
+}
+
+.metric-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #a6b1d0;
+  font-size: 12px;
+}
+
+.metric-heading span {
+  color: #7f9cff;
+  font-size: 17px;
+}
+
+.metric-card h3 {
+  font-size: 21px;
+  margin: 10px 0 5px;
+}
+
+.metric-card small {
+  color: #7f8db0;
+  font-size: 11px;
+}
+
+/* ==============================
+   SUN AND MOON
+============================== */
+
+.sun-summary {
+  padding: 20px;
+}
+
+.sun-summary h3 {
+  font-size: 15px;
+  margin-bottom: 22px;
+}
+
+.sun-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  gap: 22px 15px;
+}
+
+.sun-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sun-symbol {
+  font-size: 25px;
+  color: #ffc94d;
+}
+
+.sun-item small,
+.sun-item strong {
+  display: block;
+}
+
+.sun-item small {
+  color: #8295c5;
+  font-size: 11px;
+  margin-bottom: 5px;
+}
+
+.sun-item strong {
+  font-size: 12px;
+}
+
+.sun-curve {
+  height: 38px;
+  position: relative;
+
+  border-top: 2px dashed #4c64b8;
+  border-radius: 50% 50% 0 0;
+  margin-top: 15px;
+}
+
+.sun-curve span {
+  position: absolute;
+  top: -22px;
+  left: 48%;
+
+  color: #ffcc36;
+  font-size: 18px;
+}
+
+.moon-curve span {
+  color: #8db4ff;
+}

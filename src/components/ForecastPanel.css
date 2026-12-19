@@ -1,0 +1,116 @@
+/* ==============================
+   FORECAST PANEL
+============================== */
+/* ==============================
+   COMMON CARD STYLE
+============================== */
+
+.current-card,
+.metric-card,
+.sun-summary,
+.forecast-panel {
+  border: 1px solid rgba(127, 143, 196, 0.34);
+  background: rgba(7, 12, 43, 0.55);
+  border-radius: 17px;
+  backdrop-filter: blur(16px);
+}
+.forecast-panel {
+  padding: 19px;
+  min-height: 100%;
+}
+
+.forecast-tabs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tab-list {
+  display: flex;
+  gap: 18px;
+}
+
+.forecast-tabs button {
+  padding: 8px 0;
+
+  background: transparent;
+  border: none;
+  color: #8c9bc1;
+  font-size: 12px;
+}
+
+.forecast-tabs button.active-tab {
+  color: white;
+  border-bottom: 2px solid #65a4ff;
+}
+
+.forecast-tabs .monthly-button {
+  padding: 10px 13px;
+
+  background: #087df5;
+  color: white;
+  border-radius: 8px;
+}
+
+.forecast-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.forecast-row {
+  display: grid;
+
+  grid-template-columns:
+    38px
+    minmax(90px, 1fr)
+    55px
+    minmax(85px, 1fr);
+
+  align-items: center;
+  gap: 8px;
+  padding: 16px 0;
+
+  border-bottom: 1px solid rgba(112, 128, 173, 0.18);
+}
+
+.forecast-row:last-child {
+  border-bottom: none;
+}
+
+.forecast-icon {
+  font-size: 25px;
+}
+
+.forecast-condition small {
+  color: #8997bc;
+  font-size: 11px;
+}
+
+.forecast-condition p {
+  font-size: 12px;
+  margin-top: 5px;
+  color: #d5dafa;
+}
+
+.forecast-row h3 {
+  font-size: 23px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.forecast-row sup {
+  font-size: 10px;
+}
+
+.forecast-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+
+  color: #8997bc;
+  font-size: 10px;
+  white-space: nowrap;
+}

@@ -1,0 +1,121 @@
+.weather-app {
+  width: 100%;
+  min-height: 100vh;
+  max-width: 1600px;
+  margin: auto;
+  padding: 28px 35px;
+
+  background:
+    radial-gradient(
+      ellipse at top right,
+      rgba(65, 15, 150, 0.65),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #071a38, #100b36 65%, #171039);
+}
+
+/* ==============================
+   DASHBOARD GRID
+============================== */
+
+.dashboard-layout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.2fr)
+    minmax(0, 0.8fr);
+
+  gap: 20px;
+  align-items: stretch;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.right-column {
+  min-width: 0;
+}
+
+/* ==============================
+   RESPONSIVE TABLET
+============================== */
+
+@media (max-width: 1100px) {
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .forecast-panel {
+    min-height: auto;
+  }
+
+  .topbar {
+    flex-wrap: wrap;
+  }
+
+  .search-box {
+    max-width: 100%;
+  }
+}
+
+/* ==============================
+   RESPONSIVE MOBILE
+============================== */
+
+@media (max-width: 650px) {
+  .weather-app {
+    padding: 12px;
+    border-radius: 0;
+  }
+
+  .topbar {
+    gap: 13px;
+  }
+
+  .location,
+  .profile > span:not(.avatar),
+  .icon-button {
+    display: none;
+  }
+
+  .search-box {
+    order: 5;
+    max-width: none;
+    flex-basis: 100%;
+  }
+
+  .metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .forecast-row {
+    grid-template-columns: 32px minmax(80px, 1fr) 48px;
+  }
+
+  .forecast-details {
+    display: none;
+  }
+
+  .tab-list {
+    gap: 12px;
+  }
+
+  .sun-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .temperature-area h1 {
+    font-size: 55px;
+  }
+
+  .current-card {
+    padding: 17px;
+  }
+
+  .forecast-panel {
+    padding: 14px;
+  }
+}

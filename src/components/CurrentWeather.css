@@ -1,0 +1,81 @@
+/* ==============================
+   CURRENT WEATHER
+============================== */
+
+.current-card {
+  padding: 22px;
+  min-height: 245px;
+
+  background:
+    radial-gradient(
+      circle at 80% 30%,
+      rgba(57, 79, 190, 0.25),
+      transparent 40%
+    ),
+    rgba(8, 12, 45, 0.75);
+}
+
+.current-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.eyebrow {
+  font-size: 12px;
+  color: #8999c9;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.current-top h2 {
+  font-size: 23px;
+  margin-bottom: 6px;
+}
+
+.muted {
+  font-size: 13px;
+  color: #8792b5;
+}
+
+.temperature-area {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-top: 20px;
+}
+
+.weather-art {
+  font-size: 43px;
+}
+
+.temperature-area h1 {
+  font-size: 62px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.weather-condition h3 {
+  font-size: 19px;
+  margin-bottom: 5px;
+}
+
+.weather-condition p {
+  color: #aab7dd;
+  font-size: 13px;
+}
+
+.temperature-range {
+  display: flex;
+  gap: 22px;
+  margin-top: 17px;
+
+  color: #aab7dd;
+  font-size: 13px;
+}
+
+.weather-description {
+  color: #9aa8d0;
+  font-size: 13px;
+  margin-top: 13px;
+}
